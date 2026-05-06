@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "ThinkCheck Lite - AI矛盾检测",
+  "version": "1.0.0",
+  "description": "一键发现AI回答中的逻辑矛盾。基于晶脉哲学谐振理论开发，完整系统见GitHub。",
+  "permissions": ["contextMenus", "storage", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "ThinkCheck Lite",
+    "default_icon": {
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "css": ["content.css"]
+  }],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
